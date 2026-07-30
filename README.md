@@ -134,6 +134,15 @@ This project was developed as part of my learning journey during the **NTI Data 
 
 ---
 
+## 👨‍💻 Author
+
+**Moaz Mohamed Abdelghany**
+
+- 💼 LinkedIn: https://www.linkedin.com/in/moaz-mohamed-abdelghany
+- 💻 GitHub: https://github.com/moaz-abdelghany
+
+---
+
 ## 📄 License
 
 This project is licensed under the MIT License.
